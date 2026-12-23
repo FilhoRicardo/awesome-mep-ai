@@ -6,7 +6,7 @@
 
 Every entry is vetted by hand and carries plain-English notes on what it does, concrete MEP use cases, how hard it is to adopt for each discipline, how to try it, and the honest catch. Past issues: [Substack archive](https://mepairadar.substack.com).
 
-**18 vetted tools** (12 with a public source-code license, 6 proprietary commercial) · Last verified: **2026-12-23**
+**19 vetted tools** (12 with a public source-code license, 7 proprietary commercial) · Last verified: **2026-12-23**
 
 ## Contents
 
@@ -14,7 +14,7 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 - [Electrical](#electrical) (3)
 - [Plumbing](#plumbing) (2)
 - [BMS & Controls](#bms--controls) (3)
-- [BIM / Revit & Open BIM](#bim--revit--open-bim) (6)
+- [BIM / Revit & Open BIM](#bim--revit--open-bim) (7)
 - [Building Energy](#building-energy) (1)
 - [Overview table](#overview-table)
 - [Contribute / Submit a Tool](#contribute--submit-a-tool)
@@ -42,6 +42,7 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 | [IFClite](#16-ifclite) | BIM / Revit & Open BIM | Open source | MPL-2.0 | 544 | 2026-12-23 |
 | [ProtoForge](#17-protoforge) | BMS & Controls | Open source | MIT | 366 | 2026-12-23 |
 | [Horizun Revit MCP](#18-horizun-revit-mcp) | BIM / Revit & Open BIM | Open source | Apache-2.0 | 122 | 2026-12-21 |
+| [Monta AI](#19-monta-ai) | BIM / Revit & Open BIM | Commercial | Proprietary | — | — |
 
 ## Mechanical / HVAC
 
@@ -594,6 +595,37 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 **How to try it:** https://github.com/HorizunGroup/horizun-revit-mcp/releases/latest - Download `horizun-mcp-<version>-setup.exe` for Revit 2023–2027 on Windows and run `horizun_health`.
 
 **The catch:** Windows + Autodesk Revit 2023–2027 only. Some advanced batch/automation tools (42 of 152) are reserved for the paid Pro edition, and every AI edit still requires engineering review on live project models.
+
+<sub>Verified 2026-12-23 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
+### 19. [Monta AI](https://www.monta.ai/)
+
+**Link:** https://www.monta.ai/ · **Type:** Commercial Revit add-in (spatial AI assistant)
+
+- **Disciplines:** BIM/Revit, Open BIM, Mechanical/HVAC, Electrical
+- **Open source vs. commercial:** Commercial (proprietary). Free early access / Revit add-in trial; no public self-serve pricing yet.
+
+**What it is:** A commercial Revit-native spatial AI assistant (founded 2024 by Omar Maher and Mohamed El-Geish) that reads drawings, specs, and firm standards to generate and update editable LOD 300/350 Revit models with IFC export. Its December 2026 MEP release updates air, fire alarm, lighting, and power automatically when architectural walls move, with human-in-the-loop approval before changing the model.
+
+**Why MEP engineers should care:**
+
+- Re-coordinates air, fire alarm, lighting, and power automatically after late architectural layout changes (like splitting an open office into meeting rooms) instead of manual rework.
+- Checks layouts against project specs and building codes (e.g., ADA, IBC, IRC) and optimizes lighting options for lowest wattage meeting a 500 lux target.
+- Works natively with a firm's own Revit templates, family libraries, and linked models, asks for engineer sign-off before applying edits, and exports to Revit or IFC.
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Moderate | Natural-language edits inside Revit are approachable, but HVAC coverage is early (air distribution shown; heating/cooling demos still upcoming) and requires engineering review. |
+| Electrical | Moderate | Handles lighting wattage/lux checks, fire alarm, and power layout updates in Revit with code checks, though firm families and standards still need setup. |
+| Plumbing | Hard | Plumbing and sprinkler workflows are not live yet (announced as upcoming demos). |
+| BMS | N/A | Focused on Revit/IFC spatial design and coordination, not controls or BMS point mapping. |
+| CS/BIM Dev | Easy | Native Revit workflow using existing templates and family libraries with IFC export; no custom scripting required. |
+
+**How to try it:** Request or download the free early-access Revit add-in via https://www.monta.ai/ (contact@monta.ai).
+
+**The catch:** Very early for MEP specifically — only air, fire alarm, lighting, and power are shown so far, while plumbing, sprinklers, heating/cooling, and full clash coordination are still upcoming. Proprietary/closed-source with no public pricing yet.
 
 <sub>Verified 2026-12-23 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 

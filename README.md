@@ -6,16 +6,17 @@
 
 Every entry is vetted by hand and carries plain-English notes on what it does, concrete MEP use cases, how hard it is to adopt for each discipline, how to try it, and the honest catch. Past issues: [Substack archive](https://mepairadar.substack.com).
 
-**19 vetted tools** (12 with a public source-code license, 7 proprietary commercial) · Last verified: **2026-12-23**
+**23 vetted tools** (14 with a public source-code license, 9 proprietary commercial) · Last verified: **2026-12-25**
 
 ## Contents
 
-- [Mechanical / HVAC](#mechanical--hvac) (3)
-- [Electrical](#electrical) (3)
+- [Mechanical / HVAC](#mechanical--hvac) (4)
+- [Electrical](#electrical) (4)
 - [Plumbing](#plumbing) (2)
 - [BMS & Controls](#bms--controls) (3)
-- [BIM / Revit & Open BIM](#bim--revit--open-bim) (7)
+- [BIM / Revit & Open BIM](#bim--revit--open-bim) (8)
 - [Building Energy](#building-energy) (1)
+- [Other](#other) (1)
 - [Overview table](#overview-table)
 - [Contribute / Submit a Tool](#contribute--submit-a-tool)
 - [Sponsor](#sponsor)
@@ -43,6 +44,10 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 | [ProtoForge](#17-protoforge) | BMS & Controls | Open source | MIT | 366 | 2026-12-23 |
 | [Horizun Revit MCP](#18-horizun-revit-mcp) | BIM / Revit & Open BIM | Open source | Apache-2.0 | 122 | 2026-12-21 |
 | [Monta AI](#19-monta-ai) | BIM / Revit & Open BIM | Commercial | Proprietary | — | — |
+| [OpenConstructionDesign](#20-openconstructiondesign) | Other | Open source | AGPL-3.0 | 303 | 2026-12-25 |
+| [bim-skills](#21-bim-skills) | BIM / Revit & Open BIM | Open source | MIT | 97 | 2026-12-19 |
+| [Endra AI](#22-endra-ai) | Electrical | Commercial | Proprietary | — | — |
+| [AutoMEP](#23-automep) | Mechanical / HVAC | Commercial | Proprietary | — | — |
 
 ## Mechanical / HVAC
 
@@ -143,6 +148,37 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 
 <sub>Verified 2026-12-18 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 
+### 23. [AutoMEP](https://automep.app/)
+
+**Link:** https://automep.app/ · **Type:** Commercial browser-based AI drafter for AutoCAD & Revit MEP
+
+- **Disciplines:** Mechanical/HVAC, Electrical, Plumbing, BIM/Revit
+- **Open source vs. commercial:** Commercial (proprietary). 7-day free trial, paid plans from $39/month, cancel anytime.
+
+**What it is:** A 100% browser-based AI drafting agent for MEP engineers and CAD drafters: upload an AutoCAD DWG or Revit RVT file, describe layout or revision changes in plain English, and download a native edited DWG/RVT (plus PDF) after an automated self-review pass.
+
+**Why MEP engineers should care:**
+
+- Automates repetitive multi-discipline drafting edits — ceiling diffusers/grilles, lighting grids, smoke detectors, receptacles, panels/homeruns, duct/pipe/conduit routing, legends, tagging, and sheet annotations — with zero plugin install.
+- Places new geometry on AIA/NCS National CAD Standard layers (e.g., `M-DUCT-SUPP`) or matches an office's existing CAD layer standards and xrefs without binding.
+- Runs a separate AI review pass checking clearances (walls, doors/swings, room tags, diffusers) and returns native DWG/RVT files ready for engineer sign-off.
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Easy | Browser upload + plain-English instructions for diffusers, grilles, dampers, and duct routing with no CAD macros or installs. |
+| Electrical | Easy | Handles ceiling lighting grids, smoke detectors, receptacles, panels, and homeruns directly on DWG/RVT plans. |
+| Plumbing | Easy | Supports pipe routing, valves, slope annotations, and fixture labels directly on uploaded drawings. |
+| BMS | N/A | CAD/BIM drafting automation tool, not a BMS or controls platform. |
+| CS/BIM Dev | Easy | Zero local install or Revit/AutoCAD plugin maintenance; outputs native DWG/RVT files. |
+
+**How to try it:** Upload a test DWG or RVT directly at https://automep.app/ (7-day free trial; paid plans start at $39/month).
+
+**The catch:** Cloud-hosted drafting requires uploading project DWG/RVT files (check client NDA/security rules), focuses on drafting/layout rather than stamped engineering calculations, and complex revisions still require careful CAD/BIM QA.
+
+<sub>Verified 2026-12-25 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
 ## Electrical
 
 ### 4. [Design Master ElectroBIM MCP Server](https://www.designmaster.biz/mcp)
@@ -239,6 +275,37 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 **The catch:** Accuracy depends on drawing quality and symbol similarity; the vendor publishes no accuracy figure. DWG/DXF must be plotted to PDF. Stored files are not encrypted at rest per its FAQ. AGPL-3.0 on the repo matters for hosted derivatives.
 
 <sub>Verified 2026-12-18 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
+### 22. [Endra AI](https://www.endra.ai/)
+
+**Link:** https://www.endra.ai/ · **Type:** Commercial AI MEP design automation platform
+
+- **Disciplines:** Electrical, Mechanical/HVAC, BIM/Revit
+- **Open source vs. commercial:** Commercial (proprietary enterprise SaaS; demo-led rollout across the US, UK, EU, and Middle East; no public self-serve pricing).
+
+**What it is:** A Stockholm-based AI MEP engineering automation platform (backed by $75M in funding and piloted by firms including AtkinsRéalis, Ramboll, Buro Happold, Hoare Lea, and AFRY) that turns firm design standards into Playbooks and uses AI agents to generate Revit-synced MEP models, calculations, schedules, and documentation.
+
+**Why MEP engineers should care:**
+
+- Endra Power Studio is live for Electrical: automates unit placement, circuiting, cable and equipment sizing, routing, single-line diagrams, panel/cable/equipment schedules, load calculations, and BOMs.
+- Playbooks and Typical Rooms capture firm-specific standards so one designed room replicates across hundreds of similar rooms while preserving institutional knowledge.
+- Native Revit sync (workset-aware with revert controls), ISO 27001 / SOC 2 Type II / Cyber Essentials+ / GDPR compliance, and explicit no-training commitment on customer input models.
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Hard | Mechanical/HVAC (heating, cooling, ventilation routing, energy modeling, and calculations) is listed as ETA 2027, not live yet. |
+| Electrical | Moderate | Purpose-built for electrical engineers with native Revit sync, though encoding firm Playbooks and regional standards requires upfront onboarding. |
+| Plumbing | Hard | Plumbing module is marked 'To be announced' with no live release yet. |
+| BMS | N/A | Focused on MEP design automation, sizing, and Revit deliverables rather than BMS controls. |
+| CS/BIM Dev | Easy | Cloud platform with native Revit sync and structured Playbook configuration; no custom plugin coding needed. |
+
+**How to try it:** Request a live demo via https://www.endra.ai/ (rolling out across US, UK, EU, and Middle East).
+
+**The catch:** Only Electrical (Endra Power Studio) is live today — Mechanical/HVAC is ETA 2027 and Plumbing is TBA. Enterprise demo-gated sales with no self-serve trial or public pricing.
+
+<sub>Verified 2026-12-25 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 
 ## Plumbing
 
@@ -629,6 +696,39 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 
 <sub>Verified 2026-12-23 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 
+### 21. [bim-skills](https://github.com/chuongmep/bim-skills)
+
+**Link:** https://github.com/chuongmep/bim-skills · **Type:** Open-source AI agent skills library for BIM & AEC
+
+- **Disciplines:** BIM/Revit, Open BIM, Mechanical/HVAC, Building Energy, BMS, AI/MCP
+- **Open source vs. commercial:** Open-source under MIT license (free).
+- **GitHub:** ⭐ 97 stars · License: MIT · Last pushed: 2026-12-19 · Latest release: v0.10.2 (2026-12-19)
+- **Related:** [article](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents)
+
+**What it is:** A curated open-source collection of 140+ modular Agent Skills that packages BIM team workflows — IFC querying/editing, IDS authoring, clash detection, QA/QC audits, ISO 19650 BEPs, MEP sizing, energy analysis, and COBie/IoT/BMS handover — for Claude Code, Codex, Cursor, Gemini CLI, Copilot, and OpenCode.
+
+**Why MEP engineers should care:**
+
+- Includes dedicated `analysis` (MEP sizing, building energy, embodied carbon) and `operations` (COBie, FM asset registers, digital twins, IoT/BMS) skill plugins alongside Revit/AutoCAD/Bonsai modeling skills.
+- Standardizes repetitive BIM coordination tasks — clash triage (`/coordination:clash-run`), scored QA/QC checks (`/coordination:qaqc-check`), IDS validation, and IFC summaries (`/data:ifc-summary`).
+- Works across every major AI coding agent via the open Agent Skills format with one-command installation (`npx skills add chuongmep/bim-skills`).
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Moderate | Skills give structured MEP sizing and energy workflows, but engineers still need to run a supported AI agent (Claude Code, Cursor, or Claude Desktop). |
+| Electrical | Moderate | Useful for Revit/IFC QA checks, clash triage, and schedule-Excel round trips once installed in an agent. |
+| Plumbing | Moderate | Strong fit for clash coordination, IDS compliance checks, and COBie handover prep. |
+| BMS | Moderate | Operations plugin covers COBie, FM asset registers, and IoT/BMS handover workflows, though live BMS protocol integration requires separate connectors. |
+| CS/BIM Dev | Easy | One-line `npx skills add chuongmep/bim-skills` or shell installer; MIT-licensed Markdown skills are trivial to customize for firm standards. |
+
+**How to try it:** Run `npx skills add chuongmep/bim-skills` (or install via Claude Code `/plugin marketplace add chuongmep/bim-skills`), or download `<skill>.zip` from https://github.com/chuongmep/bim-skills/releases/latest.
+
+**The catch:** Skills guide an AI agent's methodology and scripts rather than acting as a standalone GUI app — output accuracy still depends on the underlying LLM, local Python/IFC tools, and engineering sign-off.
+
+<sub>Verified 2026-12-25 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
 ## Building Energy
 
 ### 13. [EnergyPlus-MCP (LBNL)](https://github.com/LBNL-ETA/EnergyPlus-MCP)
@@ -662,6 +762,41 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 **The catch:** Requires Docker and an MCP client. Default build targets EnergyPlus 26.2.0. Research-grade (v0.3.0); AI-made model edits still need engineer review.
 
 <sub>Verified 2026-12-18 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
+## Other
+
+### 20. [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign)
+
+**Link:** https://github.com/datadrivenconstruction/OpenConstructionDesign · **Type:** Open-source CAD-BIM editor with native MCP server & CLI
+
+- **Disciplines:** Open BIM, BIM/Revit, Mechanical/HVAC, Electrical, Plumbing, AI/MCP
+- **Open source vs. commercial:** Open-source under AGPL-3.0 (free desktop builds for Windows/macOS/Linux, browser demo, CLI, and local MCP server).
+- **GitHub:** ⭐ 303 stars · License: AGPL-3.0 · Last pushed: 2026-12-25 · Latest release: v2.1.1 (2026-12-25)
+- **Related:** [website](https://openconstructiondesign.com/) · [demo](https://openconstructiondesign.com/demo/)
+
+**What it is:** A free, offline-capable open-source CAD-BIM editor where engineers and AI agents share the exact same 144 modeling tools via a built-in assistant, local MCP server (HTTP or stdio), CLI, Lua, or Python. Supports full IFC2X3/IFC4/IFC4.3 round-trip plus DWG, DXF, PDF, XLSX, BCF, and IDS.
+
+**Why MEP engineers should care:**
+
+- Models MEP building elements natively — ducts, pipes, cable carriers, fixtures, and detailed plant rooms (insulated pipes, flanged valves, pump sets, heat pumps, buffer vessels) — without proprietary BIM license lock-in.
+- Let an AI agent draft or audit a model over MCP (`ddc mcp stdio` or HTTP on port 47621) or CLI (`ddc run` / `ddc check`) with human preview-and-Apply control.
+- Round-trip IFC2X3/4/4.3 models alongside DWG/DXF drawings, PDF sheets, and XLSX quantity/estimate workbooks from a single `.ddc` project file.
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Moderate | Browser demo and desktop installers make it easy to test plant room and duct modeling, though adopting a new CAD-BIM editor outside Revit takes adjustment. |
+| Electrical | Moderate | Supports cable carriers, fixtures, and automated sheet/schedule export, but lacks built-in electrical load/circuiting calculation engines. |
+| Plumbing | Moderate | Handles pipe runs, valves, and fixtures with IFC/DWG export; hydraulic sizing still needs external calculation tools. |
+| BMS | N/A | CAD-BIM geometry authoring and IFC exchange tool rather than controls or BMS point engineering. |
+| CS/BIM Dev | Easy | Clean local MCP server (`ddc mcp stdio`), CLI, Lua, and Python hooks all driving the same 144-tool catalog. |
+
+**How to try it:** Try instantly in the browser at https://openconstructiondesign.com/demo/ or download the desktop/CLI release at https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/latest.
+
+**The catch:** AGPL-3.0 copyleft license requires care before embedding in proprietary SaaS; still young compared to mature Revit MEP libraries and lacks built-in ASHRAE/IEC engineering calculation solvers.
+
+<sub>Verified 2026-12-25 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 
 ## Contribute / Submit a Tool
 

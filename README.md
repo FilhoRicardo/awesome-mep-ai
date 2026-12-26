@@ -6,14 +6,14 @@
 
 Every entry is vetted by hand and carries plain-English notes on what it does, concrete MEP use cases, how hard it is to adopt for each discipline, how to try it, and the honest catch. Past issues: [Substack archive](https://mepairadar.substack.com).
 
-**23 vetted tools** (14 with a public source-code license, 9 proprietary commercial) · Last verified: **2026-12-25**
+**24 vetted tools** (14 with a public source-code license, 10 proprietary commercial) · Last verified: **2026-12-26**
 
 ## Contents
 
 - [Mechanical / HVAC](#mechanical--hvac) (4)
 - [Electrical](#electrical) (4)
 - [Plumbing](#plumbing) (2)
-- [BMS & Controls](#bms--controls) (3)
+- [BMS & Controls](#bms--controls) (4)
 - [BIM / Revit & Open BIM](#bim--revit--open-bim) (8)
 - [Building Energy](#building-energy) (1)
 - [Other](#other) (1)
@@ -48,6 +48,7 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 | [bim-skills](#21-bim-skills) | BIM / Revit & Open BIM | Open source | MIT | 97 | 2026-12-19 |
 | [Endra AI](#22-endra-ai) | Electrical | Commercial | Proprietary | — | — |
 | [AutoMEP](#23-automep) | Mechanical / HVAC | Commercial | Proprietary | — | — |
+| [Smart Building DataHub](#24-smart-building-datahub) | BMS & Controls | Commercial | Proprietary | — | — |
 
 ## Mechanical / HVAC
 
@@ -469,6 +470,38 @@ Every entry is vetted by hand and carries plain-English notes on what it does, c
 **The catch:** Simulates protocol communication and point data rather than physical thermodynamics—it will not model actual airflow or heat transfer, and default demo credentials should never be exposed on a shared network.
 
 <sub>Verified 2026-12-23 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
+
+### 24. [Smart Building DataHub](https://bimdance.io/?id=data-hub)
+
+**Link:** https://bimdance.io/?id=data-hub · **Type:** Commercial web platform for BAS/BMS design (with a companion Revit plugin)
+
+- **Disciplines:** BMS, BIM/Revit, Mechanical/HVAC
+- **Open source vs. commercial:** Commercial (proprietary, BIMdance Limited). No self-serve trial and no public pricing on bimdance.io; access starts with a demo request. In an August 2026 Revit Add-ons interview, CEO Aleksandr Sutyagin said the annual subscription, covering the cloud platform and the Revit plugin, is 1,500 USD per user per year.
+- **Related:** [demo](https://booking.bimdance.io/) · [company](https://bimdance.io/) · [interview](http://revitaddons.blogspot.com/2026/08/exclusive-interview-with-bimdance-ceo.html) · [youtube](https://www.youtube.com/@bimdance)
+
+**What it is:** A browser-based platform from BIMdance for pre-construction building automation (BAS/BMS) design. It keeps controllers, field devices, and equipment in one structured model and generates control schematics, point lists, wiring diagrams, and bills of materials, with Brick Schema and Project Haystack tagging. The submitter says an AI draft can start from HVAC equipment in a Revit model; that AI step is not described on the public product page.
+
+**Why MEP engineers should care:**
+
+- Design the controls system once in the browser instead of keeping point lists, schematics, and BOMs in separate Excel, Visio, and PDF files, so a change can flow through the deliverables.
+- Produce point lists, wiring diagrams, and bills of materials from the same model, and tag the data with Brick Schema and Project Haystack for later operations use.
+- Use the companion BIMdance Control Design Revit plugin, which the site describes as bi-directionally synced with DataHub, to place devices and calculate cable routes and lengths inside Revit.
+
+**Day-to-day difficulty:**
+
+| Role | Rating | Why |
+| --- | --- | --- |
+| Mechanical/HVAC | Moderate | Useful when HVAC equipment is the starting point for controls design, but it is a BAS workflow rather than HVAC sizing, and there is no self-serve trial. |
+| Electrical | Moderate | Wiring diagrams and cable schedules are relevant to controls wiring, but this is not an electrical power-design tool and adoption still starts with a vendor demo. |
+| Plumbing | N/A | Built for building automation design, not plumbing systems. |
+| BMS | Moderate | Aimed at BAS engineers designing point lists, schematics, and wiring in the browser, but new users cannot try it without a demo and team onboarding. |
+| CS/BIM Dev | Moderate | Browser platform plus a Revit plugin for model sync and cable routing; no public API or self-serve docs were found. |
+
+**How to try it:** Open https://bimdance.io/?id=data-hub and use Request a Demo, which goes to https://booking.bimdance.io/. There is no self-serve trial.
+
+**The catch:** The public site does not describe the AI draft. The submitter says that AI draft needs a Revit model today, and that drafting from PDF specifications and drawings is planned for March 2027. There is no self-serve trial or public price list on bimdance.io; onboarding starts with a demo. Revit 2024–2027 support and a library of over 1,000 products are submitter claims, not stated on the public page.
+
+<sub>Verified 2026-12-26 · [Full listing on mepairadar.com](https://mepairadar.com)</sub>
 
 ## BIM / Revit & Open BIM
 
